@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0B0F17;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#131926;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00F0FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0088AA;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="64" height="64" rx="12" fill="url(#bg)"/>
+  <!-- Crosshair outer -->
+  <circle cx="32" cy="32" r="18" fill="none" stroke="url(#accent)" stroke-width="1.5" opacity="0.6"/>
+  <!-- Crosshair inner -->
+  <circle cx="32" cy="32" r="6" fill="none" stroke="#00F0FF" stroke-width="2"/>
+  <!-- Crosshair lines -->
+  <line x1="32" y1="8" x2="32" y2="22" stroke="#00F0FF" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="32" y1="42" x2="32" y2="56" stroke="#00F0FF" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="8" y1="32" x2="22" y2="32" stroke="#00F0FF" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="42" y1="32" x2="56" y2="32" stroke="#00F0FF" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Center dot -->
+  <circle cx="32" cy="32" r="2" fill="#00F0FF"/>
+  <!-- Corner brackets -->
+  <path d="M6 16 L6 6 L16 6" fill="none" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M48 6 L58 6 L58 16" fill="none" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M58 48 L58 58 L48 58" fill="none" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M16 58 L6 58 L6 48" fill="none" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <!-- W R T text -->
+  <text x="32" y="35" text-anchor="middle" font-family="monospace" font-size="7" font-weight="bold" fill="#00F0FF" opacity="0">WRT</text>
+</svg>

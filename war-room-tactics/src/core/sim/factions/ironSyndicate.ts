@@ -1,0 +1,50 @@
+import type { FactionDefinition } from './index.js';
+
+export const IRON_SYNDICATE_FACTION: FactionDefinition = {
+  id: 'iron_syndicate',
+  name: 'Iron Syndicate',
+  description: 'Heavy reactive armor and thermobaric artillery — overwhelming firepower.',
+  accentColor: '#FF2A4B',
+  generalPowers: [
+    {
+      type: 'artillery_barrage',
+      name: 'Cluster Artillery Barrage',
+      description: 'Saturate an area with heavy artillery shells.',
+      xpCost: 500,
+      cooldownTicks: 500,
+      cooldownRemaining: 0,
+      unlocked: false,
+      targetingMode: 'area',
+      radius: 15,
+    },
+    {
+      type: 'fuel_air_bomb',
+      name: 'Fuel-Air Bomb',
+      description: 'Drop a devastating thermobaric bomb on the target.',
+      xpCost: 1500,
+      cooldownTicks: 1500,
+      cooldownRemaining: 0,
+      unlocked: false,
+      targetingMode: 'point',
+      radius: 10,
+    },
+    {
+      type: 'paradrop',
+      name: 'Armored Paradrop',
+      description: 'Paradrop a squad of heavy infantry behind enemy lines.',
+      xpCost: 3000,
+      cooldownTicks: 1200,
+      cooldownRemaining: 0,
+      unlocked: false,
+      targetingMode: 'point',
+      radius: 8,
+    },
+  ],
+  unitStatModifiers: {
+    infantry: { hpMod: 1.1, armorMod: 1.1 },
+    recon: { armorMod: 1.2 },
+    tank: { hpMod: 1.2, armorMod: 1.3, speedMod: 0.9 },
+    artillery: { damageMod: 1.3, armorMod: 1.1 },
+    helicopter: { hpMod: 1.1 },
+  },
+};

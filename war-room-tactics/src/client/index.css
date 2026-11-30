@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-vanguard: #00F0FF;
+  --color-syndicate: #FF2A4B;
+  --color-shadow: #FFB800;
+  --color-war-bg: #0B0F17;
+  --color-war-panel: #131926;
+  --color-war-border: #1E2A3A;
+  --color-hud-green: #00FF88;
+}
+
+/* War Room scanline overlay */
+.scanline-overlay {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 240, 255, 0.015) 2px,
+    rgba(0, 240, 255, 0.015) 4px
+  );
+  z-index: 100;
+}
+
+/* HUD panel base style */
+.hud-panel {
+  @apply bg-war-panel/90 border border-war-border backdrop-blur-sm;
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* Selection box */
+.selection-box {
+  border: 1px solid var(--color-vanguard);
+  background: rgba(0, 240, 255, 0.08);
+  pointer-events: none;
+  position: absolute;
+  z-index: 50;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-war-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-war-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-vanguard);
+}

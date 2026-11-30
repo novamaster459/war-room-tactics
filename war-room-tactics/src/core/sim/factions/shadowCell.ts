@@ -1,0 +1,50 @@
+import type { FactionDefinition } from './index.js';
+
+export const SHADOW_CELL_FACTION: FactionDefinition = {
+  id: 'shadow_cell',
+  name: 'Shadow Cell',
+  description: 'Stealth, guerrilla tactics, and fast technicals — strike from the shadows.',
+  accentColor: '#FFB800',
+  generalPowers: [
+    {
+      type: 'ambush_mines',
+      name: 'Hidden Mine Field',
+      description: 'Plant concealed anti-vehicle mines in the target area.',
+      xpCost: 500,
+      cooldownTicks: 400,
+      cooldownRemaining: 0,
+      unlocked: false,
+      targetingMode: 'area',
+      radius: 10,
+    },
+    {
+      type: 'smoke_screen',
+      name: 'Smoke Screen',
+      description: 'Deploy smoke to conceal troop movements and block LoS.',
+      xpCost: 1500,
+      cooldownTicks: 600,
+      cooldownRemaining: 0,
+      unlocked: false,
+      targetingMode: 'area',
+      radius: 14,
+    },
+    {
+      type: 'paradrop',
+      name: 'Guerrilla Paradrop',
+      description: 'Paradrop stealth infantry squads into enemy territory.',
+      xpCost: 3000,
+      cooldownTicks: 1000,
+      cooldownRemaining: 0,
+      unlocked: false,
+      targetingMode: 'point',
+      radius: 8,
+    },
+  ],
+  unitStatModifiers: {
+    infantry: { speedMod: 1.2, damageMod: 0.9 },
+    recon: { speedMod: 1.3, damageMod: 1.1 },
+    tank: { speedMod: 1.1, hpMod: 0.85, armorMod: 0.85 },
+    artillery: { speedMod: 1.2, damageMod: 0.9 },
+    helicopter: { speedMod: 1.2, damageMod: 1.0 },
+  },
+};

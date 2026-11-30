@@ -1,0 +1,50 @@
+import type { FactionDefinition } from './index.js';
+
+export const VANGUARD_FACTION: FactionDefinition = {
+  id: 'vanguard',
+  name: 'Vanguard Coalition',
+  description: 'High-tech precision warfare — drones, railguns, and electronic superiority.',
+  accentColor: '#00F0FF',
+  generalPowers: [
+    {
+      type: 'drone_swarm',
+      name: 'Recon Drone Swarm',
+      description: 'Deploy autonomous recon drones that reveal a large area.',
+      xpCost: 500,
+      cooldownTicks: 600,
+      cooldownRemaining: 0,
+      unlocked: false,
+      targetingMode: 'area',
+      radius: 20,
+    },
+    {
+      type: 'tactical_emp',
+      name: 'Tactical EMP',
+      description: 'Disable vehicles and structures in the target area.',
+      xpCost: 1500,
+      cooldownTicks: 1200,
+      cooldownRemaining: 0,
+      unlocked: false,
+      targetingMode: 'area',
+      radius: 12,
+    },
+    {
+      type: 'a10_strafe',
+      name: 'A-10 Strafing Run',
+      description: 'Call in a devastating A-10 strafing run along a line.',
+      xpCost: 3000,
+      cooldownTicks: 1800,
+      cooldownRemaining: 0,
+      unlocked: false,
+      targetingMode: 'point',
+      radius: 6,
+    },
+  ],
+  unitStatModifiers: {
+    infantry: { damageMod: 1.1 },
+    recon: { speedMod: 1.15, damageMod: 1.1 },
+    tank: { armorMod: 0.9, damageMod: 1.15 },
+    artillery: { damageMod: 1.2 },
+    helicopter: { speedMod: 1.1, damageMod: 1.1 },
+  },
+};

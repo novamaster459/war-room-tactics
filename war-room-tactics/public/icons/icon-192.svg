@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg192" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0B0F17;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#131926;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="32" fill="url(#bg192)"/>
+  <circle cx="96" cy="96" r="52" fill="none" stroke="#00F0FF" stroke-width="3" opacity="0.5"/>
+  <circle cx="96" cy="96" r="18" fill="none" stroke="#00F0FF" stroke-width="4"/>
+  <line x1="96" y1="24" x2="96" y2="68" stroke="#00F0FF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="96" y1="124" x2="96" y2="168" stroke="#00F0FF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="24" y1="96" x2="68" y2="96" stroke="#00F0FF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="124" y1="96" x2="168" y2="96" stroke="#00F0FF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="96" cy="96" r="5" fill="#00F0FF"/>
+  <path d="M18 48 L18 18 L48 18" fill="none" stroke="#00F0FF" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <path d="M144 18 L174 18 L174 48" fill="none" stroke="#00F0FF" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <path d="M174 144 L174 174 L144 174" fill="none" stroke="#00F0FF" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <path d="M48 174 L18 174 L18 144" fill="none" stroke="#00F0FF" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+</svg>
